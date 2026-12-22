@@ -11,6 +11,8 @@ A scroll-driven Serengeti story that opens into a five-day northern Tanzania saf
 
 ---
 
+[![Kivuli opening chapter: two elephants cross the Serengeti at sunset](readme-media/the-long-walk.webp)](https://thealphasigmas.github.io/kivuli/)
+
 ## How to explore
 
 | Experience | What to do |
