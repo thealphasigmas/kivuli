@@ -9,7 +9,7 @@ A cinematic, scroll-driven Serengeti story that opens into a five-day northern T
 
 <a href="https://thealphasigmas.github.io/kivuli/"><img src="./readme-media/studio/launch.svg" alt="Watch and explore" width="190" height="42"></a> &nbsp; <a href="#how-to-explore"><img src="./readme-media/studio/guide.svg" alt="How to explore" width="178" height="42"></a>
 
-[Behind the experience](#behind-the-experience) &nbsp; · &nbsp; [Run locally](#run-locally) &nbsp; · &nbsp; [Project notes](Ai.md)
+[Image gallery](#the-world-of-kivuli) &nbsp; · &nbsp; [Behind the experience](#behind-the-experience) &nbsp; · &nbsp; [Run locally](#run-locally) &nbsp; · &nbsp; [Project notes](Ai.md)
 
 </div>
 
@@ -22,6 +22,28 @@ Follow a mother elephant and calf across the landscape in a one-minute interacti
 | Cinematic story | Safari concept |
 | --- | --- |
 | Real-time landscape and wildlife animation, chapter navigation and timeline controls | Five-day itinerary, destination sketch and downloadable travel brief |
+
+## The world of Kivuli
+
+<a href="https://thealphasigmas.github.io/kivuli/"><img src="./0.webp" width="100%" alt="Golden savannah at sunrise with acacia trees and layered distant hills"></a>
+
+<a href="https://thealphasigmas.github.io/kivuli/"><img src="./4.webp" width="100%" alt="An elephant walking through golden grass beneath an acacia tree"></a>
+
+### Beyond the film
+
+Explore the campaign's safari imagery and destination concepts.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://thealphasigmas.github.io/kivuli/"><img src="./s0.webp" width="100%" alt="Lion in golden savannah grasses"></a><br><strong>Wildlife encounters</strong></td>
+<td width="50%" valign="top"><a href="https://thealphasigmas.github.io/kivuli/"><img src="./s1.webp" width="100%" alt="Safari vehicle watching giraffes at sunrise"></a><br><strong>The safari journey</strong></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><a href="https://thealphasigmas.github.io/kivuli/"><img src="./s3.webp" width="100%" alt="Green Ngorongoro-inspired crater landscape and lake beneath distant mountains"></a><br><strong>Northern Tanzania itinerary concept</strong></td>
+</tr>
+</table>
+
+[**Watch and explore Kivuli**](https://thealphasigmas.github.io/kivuli/)
 
 ## How to explore
 
